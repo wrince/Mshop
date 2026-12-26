@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop clothing, shoes and accessories with prices in Ethiopian Birr.">
+  <title>Habesha Market | Fashion & Accessories</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Habesha Market home"><span class="brand-mark">H</span> Habesha<span>Market</span></a>
+    <form class="search" id="searchForm">
+      <input id="searchInput" type="search" placeholder="Search clothes, shoes, accessories..." aria-label="Search products">
+      <button type="submit" aria-label="Search">⌕</button>
+    </form>
+    <button class="cart-button" id="cartToggle">🛒 Cart <span id="cartCount">0</span></button>
+  </header>
+
+  <nav class="categories" aria-label="Product categories">
+    <button class="category active" data-category="All">All</button>
+    <button class="category" data-category="Clothing">Clothing</button>
+    <button class="category" data-category="Shoes">Shoes</button>
+    <button class="category" data-category="Accessories">Accessories</button>
+    <button class="category" data-category="Bags">Bags</button>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">STYLE THAT FEELS LIKE YOU</p>
+        <h1>Find your next<br><span>favorite look.</span></h1>
+        <p>Explore everyday fashion, shoes and accessories. Clear prices in Ethiopian Birr.</p>
+        <a class="hero-link" href="#shop">Explore products <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun"></div><div class="art-card card-one">✦</div><div class="art-card card-two">STYLE</div>
+        <div class="art-caption">NEW SEASON<br><b>NEW YOU</b></div>
+      </div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE COLLECTION</p><h2>Popular products</h2></div>
+        <label class="sort-label">Sort by
+          <select id="sortSelect">
+            <option value="featured">Featured</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+          </select>
+        </label>
+      </div>
+      <p class="result-line" id="resultLine">Showing all products</p>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>No products found. Try another search.</p>
+    </section>
+  </main>
+
+  <aside class="cart-panel" id="cartPanel" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-heading"><h2>Your cart</h2><button id="closeCart" class="close-button" aria-label="Close cart">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="cart-empty">Your cart is empty.</p></div>
+    <div class="cart-footer">
+      <div class="total-row"><span>Subtotal</span><strong id="cartTotal">ETB 0</strong></div>
+      <p class="cart-note">Delivery fees, if any, are not included.</p>
+      <button class="checkout-button" id="checkoutButton">Continue to checkout</button>
+      <p class="demo-note">Demo store: checkout is not connected to payments.</p>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <footer><a class="brand footer-brand" href="#">Habesha<span>Market</span></a><p>Fashion finds, priced in Ethiopian Birr.</p><small>Demo storefront • Product images and prices are examples.</small></footer>
+</body>
+</html>
